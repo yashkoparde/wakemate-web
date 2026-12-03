@@ -1,0 +1,6 @@
+﻿*.aux
+*.log
+*.out
+walkmatemobile/.gradle/
+walkmatemobile/app/build/
+inspo/node_modules/
