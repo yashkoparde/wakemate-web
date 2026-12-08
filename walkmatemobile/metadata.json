@@ -1,0 +1,6 @@
+{
+  "name": "WakeMate",
+  "description": "On-device AI driver drowsiness detection with live telemetry, 3-tier GPS pull-over finder, dual-channel WhatsApp and SMS SOS, and plug-and-play Arduino USB OTG and Bluetooth integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

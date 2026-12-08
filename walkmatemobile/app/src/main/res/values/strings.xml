@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WakeMate</string>
+    <string name="tagline_cockpit">ON-DEVICE AI DROWSINESS MONITOR</string>
+    <string name="status_normal">NORMAL</string>
+    <string name="status_warning">WARNING</string>
+    <string name="status_alarm">ALARM</string>
+    <string name="status_camera_off">CAMERA_OFF</string>
+    <string name="sos_button_label">SOS</string>
+    <string name="acknowledge_reset">Acknowledge &amp; Reset</string>
+    <string name="acknowledge_active_alarm">ACKNOWLEDGE &amp; RESET ALARM</string>
+    <string name="system_nominal">Monitoring Active — Nominal</string>
+    <string name="arduino_usb_connected">USB Connected</string>
+    <string name="arduino_ble_connected">BLE Connected</string>
+    <string name="arduino_bt_connected">BT Connected</string>
+    <string name="arduino_tap_connect">Tap to Connect</string>
+    <string name="relocate_map">Re-center map on vehicle</string>
+    <string name="expand_map">Expand pull-over map</string>
+    <string name="collapse_map">Collapse pull-over map</string>
+    <string name="navigate_to_spot">Navigate</string>
+    <string name="history_and_settings">Trip History &amp; Settings</string>
+    <string name="sos_send_whatsapp">Send via WhatsApp</string>
+    <string name="sos_send_sms">Send SMS Fallback</string>
+    <string name="camera_permission_needed">Camera permission required for front-facing drowsiness screening</string>
+    <string name="grant_camera_permission">Enable Camera</string>
+    <string name="location_permission_needed">Location permission needed to find nearby pull-over spots</string>
+    <string name="grant_location_permission">Enable GPS</string>
+</resources>
