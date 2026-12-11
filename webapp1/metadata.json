@@ -1,0 +1,6 @@
+{
+  "name": "WakeMate",
+  "description": "On-device AI driver drowsiness screening, live 3-tier pull-over GPS map, dual-channel SOS, and Arduino USB/BLE safety link.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
