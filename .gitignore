@@ -4,3 +4,6 @@
 walkmatemobile/.gradle/
 walkmatemobile/app/build/
 inspo/node_modules/
+
+pitch.tex
+*.pdf
